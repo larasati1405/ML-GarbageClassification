@@ -1,0 +1,30 @@
+
+# Raw datasets
+datasets/raw/
+
+# Processed image datasets
+datasets/processed/cleaned_original/
+datasets/processed/images_224/
+
+# Dataset archives
+*.zip
+*.rar
+*.7z
+
+# Python cache
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE files
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini

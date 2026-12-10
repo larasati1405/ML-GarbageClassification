@@ -1,0 +1,42 @@
+{
+    "method": "balanced",
+    "formula": "N / (K * class_count)",
+    "training_samples": 13392,
+    "num_classes": 10,
+    "class_order": [
+        "biological",
+        "battery",
+        "glass",
+        "cardboard",
+        "paper",
+        "plastic",
+        "metal",
+        "clothes",
+        "shoes",
+        "trash"
+    ],
+    "class_counts": {
+        "biological": 731,
+        "battery": 661,
+        "glass": 1858,
+        "cardboard": 1089,
+        "paper": 1247,
+        "plastic": 1288,
+        "metal": 764,
+        "clothes": 3740,
+        "shoes": 1371,
+        "trash": 643
+    },
+    "class_weights": {
+        "biological": 1.832011,
+        "battery": 2.026021,
+        "glass": 0.720775,
+        "cardboard": 1.229752,
+        "paper": 1.073937,
+        "plastic": 1.039752,
+        "metal": 1.75288,
+        "clothes": 0.358075,
+        "shoes": 0.976805,
+        "trash": 2.082737
+    }
+}

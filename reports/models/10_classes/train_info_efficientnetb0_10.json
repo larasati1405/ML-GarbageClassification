@@ -1,0 +1,8 @@
+{
+  "model": "efficientnetb0",
+  "target": "10_classes",
+  "source_model": null,
+  "train_seconds": 6416.1,
+  "params": 4062381,
+  "seed": 42
+}

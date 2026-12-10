@@ -1,0 +1,11 @@
+﻿class_name,training_images,class_weight
+biological,731,1.832011
+battery,661,2.026021
+glass,1858,0.720775
+cardboard,1089,1.229752
+paper,1247,1.073937
+plastic,1288,1.039752
+metal,764,1.75288
+clothes,3740,0.358075
+shoes,1371,0.976805
+trash,643,2.082737

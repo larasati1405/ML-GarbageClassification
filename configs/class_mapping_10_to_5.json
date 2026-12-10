@@ -1,0 +1,35 @@
+{
+  "class_mapping": {
+    "biological": "organik",
+    "battery": "B3",
+    "glass": "anorganik_daur_ulang",
+    "cardboard": "anorganik_daur_ulang",
+    "paper": "anorganik_daur_ulang",
+    "plastic": "anorganik_daur_ulang",
+    "metal": "anorganik_daur_ulang",
+    "clothes": "anorganik_lainnya",
+    "shoes": "anorganik_lainnya",
+    "trash": "residu"
+  },
+  "category_order": [
+    "organik",
+    "B3",
+    "anorganik_daur_ulang",
+    "anorganik_lainnya",
+    "residu"
+  ],
+  "category_display_names": {
+    "organik": "Organik",
+    "B3": "B3",
+    "anorganik_daur_ulang": "Anorganik Daur Ulang",
+    "anorganik_lainnya": "Anorganik Lainnya",
+    "residu": "Residu"
+  },
+  "category_colors": {
+    "organik": "#2e7d32",
+    "B3": "#c62828",
+    "anorganik_daur_ulang": "#1565c0",
+    "anorganik_lainnya": "#ef6c00",
+    "residu": "#616161"
+  }
+}

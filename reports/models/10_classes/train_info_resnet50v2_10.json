@@ -1,0 +1,8 @@
+{
+  "model": "resnet50v2",
+  "target": "10_classes",
+  "source_model": null,
+  "train_seconds": 10136.3,
+  "params": 23585290,
+  "seed": 42
+}

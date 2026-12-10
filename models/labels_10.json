@@ -1,0 +1,14 @@
+{
+  "class_order": [
+    "biological",
+    "battery",
+    "glass",
+    "cardboard",
+    "paper",
+    "plastic",
+    "metal",
+    "clothes",
+    "shoes",
+    "trash"
+  ]
+}

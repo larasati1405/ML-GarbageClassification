@@ -1,0 +1,8 @@
+{
+  "model": "mobilenetv2",
+  "target": "10_classes",
+  "source_model": null,
+  "train_seconds": 4598.2,
+  "params": 2270794,
+  "seed": 42
+}
